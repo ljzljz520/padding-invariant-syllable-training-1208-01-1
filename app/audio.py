@@ -71,6 +71,14 @@ def _resample(samples, src, dst):
     return out
 
 
+def read_pcm(path):
+    """Raw 16-bit PCM samples, without gain normalisation.
+
+    Used where absolute sample positions must be preserved (segment playback).
+    """
+    return _read_wav(path)
+
+
 def load_audio(path):
     samples, _scale = normalise(_read_wav(path))
     return samples
