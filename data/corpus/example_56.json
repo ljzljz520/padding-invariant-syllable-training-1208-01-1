@@ -1,0 +1,28 @@
+{
+ "name": "example_56",
+ "audio": "example_56.wav",
+ "sample_rate": 16000,
+ "pad_ms": 8000,
+ "annotations": [
+  {
+   "label": "go",
+   "start_ms": 159.56,
+   "end_ms": 471.31
+  },
+  {
+   "label": "ke",
+   "start_ms": 593.06,
+   "end_ms": 725.56
+  },
+  {
+   "label": "go",
+   "start_ms": 785.88,
+   "end_ms": 1027.69
+  },
+  {
+   "label": "ko",
+   "start_ms": 1121.19,
+   "end_ms": 1306.12
+  }
+ ]
+}

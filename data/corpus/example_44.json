@@ -1,0 +1,28 @@
+{
+ "name": "example_44",
+ "audio": "example_44.wav",
+ "sample_rate": 16000,
+ "pad_ms": 500,
+ "annotations": [
+  {
+   "label": "ko",
+   "start_ms": 168.75,
+   "end_ms": 336.69
+  },
+  {
+   "label": "ku",
+   "start_ms": 475.69,
+   "end_ms": 624.06
+  },
+  {
+   "label": "ka",
+   "start_ms": 696.44,
+   "end_ms": 799.06
+  },
+  {
+   "label": "ke",
+   "start_ms": 894.44,
+   "end_ms": 1089.81
+  }
+ ]
+}

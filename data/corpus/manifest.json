@@ -1,0 +1,498 @@
+{
+ "seeds": 20241208,
+ "classes": [
+  "ka",
+  "ki",
+  "ku",
+  "ke",
+  "ko",
+  "ga",
+  "gi",
+  "go"
+ ],
+ "train": [
+  {
+   "name": "example_01",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3675
+  },
+  {
+   "name": "example_02",
+   "pad_ms": 800,
+   "syllables": 4,
+   "duration_ms": 2155
+  },
+  {
+   "name": "example_03",
+   "pad_ms": 4500,
+   "syllables": 4,
+   "duration_ms": 5728
+  },
+  {
+   "name": "example_04",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1572
+  },
+  {
+   "name": "example_05",
+   "pad_ms": 1600,
+   "syllables": 4,
+   "duration_ms": 2819
+  },
+  {
+   "name": "example_06",
+   "pad_ms": 2400,
+   "syllables": 4,
+   "duration_ms": 3622
+  },
+  {
+   "name": "example_07",
+   "pad_ms": 120,
+   "syllables": 4,
+   "duration_ms": 1196
+  },
+  {
+   "name": "example_08",
+   "pad_ms": 8000,
+   "syllables": 4,
+   "duration_ms": 9291
+  },
+  {
+   "name": "example_09",
+   "pad_ms": 7500,
+   "syllables": 4,
+   "duration_ms": 8818
+  },
+  {
+   "name": "example_10",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1614
+  },
+  {
+   "name": "example_11",
+   "pad_ms": 1600,
+   "syllables": 4,
+   "duration_ms": 2845
+  },
+  {
+   "name": "example_12",
+   "pad_ms": 180,
+   "syllables": 4,
+   "duration_ms": 1452
+  },
+  {
+   "name": "example_13",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1583
+  },
+  {
+   "name": "example_14",
+   "pad_ms": 120,
+   "syllables": 4,
+   "duration_ms": 1467
+  },
+  {
+   "name": "example_15",
+   "pad_ms": 750,
+   "syllables": 4,
+   "duration_ms": 2335
+  },
+  {
+   "name": "example_16",
+   "pad_ms": 1500,
+   "syllables": 4,
+   "duration_ms": 2819
+  },
+  {
+   "name": "example_17",
+   "pad_ms": 120,
+   "syllables": 4,
+   "duration_ms": 1428
+  },
+  {
+   "name": "example_18",
+   "pad_ms": 360,
+   "syllables": 4,
+   "duration_ms": 1504
+  },
+  {
+   "name": "example_19",
+   "pad_ms": 4000,
+   "syllables": 4,
+   "duration_ms": 5251
+  },
+  {
+   "name": "example_20",
+   "pad_ms": 8000,
+   "syllables": 4,
+   "duration_ms": 9117
+  },
+  {
+   "name": "example_21",
+   "pad_ms": 360,
+   "syllables": 4,
+   "duration_ms": 1752
+  },
+  {
+   "name": "example_22",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3787
+  },
+  {
+   "name": "example_23",
+   "pad_ms": 8000,
+   "syllables": 4,
+   "duration_ms": 9310
+  },
+  {
+   "name": "example_24",
+   "pad_ms": 2400,
+   "syllables": 4,
+   "duration_ms": 3536
+  },
+  {
+   "name": "example_25",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3895
+  },
+  {
+   "name": "example_26",
+   "pad_ms": 120,
+   "syllables": 4,
+   "duration_ms": 1598
+  },
+  {
+   "name": "example_27",
+   "pad_ms": 1200,
+   "syllables": 4,
+   "duration_ms": 2380
+  },
+  {
+   "name": "example_28",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3679
+  },
+  {
+   "name": "example_29",
+   "pad_ms": 500,
+   "syllables": 4,
+   "duration_ms": 1785
+  },
+  {
+   "name": "example_30",
+   "pad_ms": 180,
+   "syllables": 4,
+   "duration_ms": 1151
+  },
+  {
+   "name": "example_31",
+   "pad_ms": 4000,
+   "syllables": 4,
+   "duration_ms": 5284
+  },
+  {
+   "name": "example_32",
+   "pad_ms": 800,
+   "syllables": 4,
+   "duration_ms": 2227
+  },
+  {
+   "name": "example_33",
+   "pad_ms": 1200,
+   "syllables": 4,
+   "duration_ms": 2239
+  },
+  {
+   "name": "example_34",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1422
+  },
+  {
+   "name": "example_35",
+   "pad_ms": 240,
+   "syllables": 4,
+   "duration_ms": 1509
+  },
+  {
+   "name": "example_36",
+   "pad_ms": 4500,
+   "syllables": 4,
+   "duration_ms": 5393
+  },
+  {
+   "name": "example_37",
+   "pad_ms": 4000,
+   "syllables": 4,
+   "duration_ms": 5370
+  },
+  {
+   "name": "example_38",
+   "pad_ms": 1600,
+   "syllables": 4,
+   "duration_ms": 2919
+  },
+  {
+   "name": "example_39",
+   "pad_ms": 360,
+   "syllables": 4,
+   "duration_ms": 1623
+  },
+  {
+   "name": "example_40",
+   "pad_ms": 250,
+   "syllables": 4,
+   "duration_ms": 1389
+  },
+  {
+   "name": "example_41",
+   "pad_ms": 3000,
+   "syllables": 4,
+   "duration_ms": 3823
+  },
+  {
+   "name": "example_42",
+   "pad_ms": 12000,
+   "syllables": 4,
+   "duration_ms": 13126
+  },
+  {
+   "name": "example_43",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3568
+  },
+  {
+   "name": "example_44",
+   "pad_ms": 500,
+   "syllables": 4,
+   "duration_ms": 1590
+  },
+  {
+   "name": "example_45",
+   "pad_ms": 750,
+   "syllables": 4,
+   "duration_ms": 2075
+  },
+  {
+   "name": "example_46",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1755
+  },
+  {
+   "name": "example_47",
+   "pad_ms": 240,
+   "syllables": 4,
+   "duration_ms": 1663
+  },
+  {
+   "name": "example_48",
+   "pad_ms": 4500,
+   "syllables": 4,
+   "duration_ms": 5835
+  },
+  {
+   "name": "example_49",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3749
+  },
+  {
+   "name": "example_50",
+   "pad_ms": 1600,
+   "syllables": 4,
+   "duration_ms": 2708
+  },
+  {
+   "name": "example_51",
+   "pad_ms": 2400,
+   "syllables": 4,
+   "duration_ms": 3727
+  },
+  {
+   "name": "example_52",
+   "pad_ms": 2500,
+   "syllables": 4,
+   "duration_ms": 3522
+  },
+  {
+   "name": "example_53",
+   "pad_ms": 240,
+   "syllables": 4,
+   "duration_ms": 1458
+  },
+  {
+   "name": "example_54",
+   "pad_ms": 1200,
+   "syllables": 4,
+   "duration_ms": 2602
+  },
+  {
+   "name": "example_55",
+   "pad_ms": 1500,
+   "syllables": 4,
+   "duration_ms": 2704
+  },
+  {
+   "name": "example_56",
+   "pad_ms": 8000,
+   "syllables": 4,
+   "duration_ms": 9306
+  },
+  {
+   "name": "example_57",
+   "pad_ms": 4500,
+   "syllables": 4,
+   "duration_ms": 5937
+  },
+  {
+   "name": "example_58",
+   "pad_ms": 1500,
+   "syllables": 4,
+   "duration_ms": 2716
+  },
+  {
+   "name": "example_59",
+   "pad_ms": 120,
+   "syllables": 4,
+   "duration_ms": 1524
+  },
+  {
+   "name": "example_60",
+   "pad_ms": 750,
+   "syllables": 4,
+   "duration_ms": 2062
+  },
+  {
+   "name": "example_61",
+   "pad_ms": 4000,
+   "syllables": 4,
+   "duration_ms": 5290
+  },
+  {
+   "name": "example_62",
+   "pad_ms": 240,
+   "syllables": 4,
+   "duration_ms": 1281
+  },
+  {
+   "name": "example_63",
+   "pad_ms": 12000,
+   "syllables": 4,
+   "duration_ms": 13284
+  },
+  {
+   "name": "example_64",
+   "pad_ms": 400,
+   "syllables": 4,
+   "duration_ms": 1454
+  }
+ ],
+ "holdout": [
+  {
+   "name": "holdout_01",
+   "pad_ms": 80,
+   "syllables": 64,
+   "duration_ms": 17426
+  },
+  {
+   "name": "holdout_02",
+   "pad_ms": 500,
+   "syllables": 64,
+   "duration_ms": 19975
+  },
+  {
+   "name": "holdout_03",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 19281
+  },
+  {
+   "name": "holdout_04",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 20184
+  },
+  {
+   "name": "holdout_05",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 20082
+  },
+  {
+   "name": "holdout_06",
+   "pad_ms": 200,
+   "syllables": 64,
+   "duration_ms": 19474
+  },
+  {
+   "name": "holdout_07",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 20098
+  },
+  {
+   "name": "holdout_08",
+   "pad_ms": 80,
+   "syllables": 64,
+   "duration_ms": 19852
+  },
+  {
+   "name": "holdout_09",
+   "pad_ms": 80,
+   "syllables": 64,
+   "duration_ms": 17999
+  },
+  {
+   "name": "holdout_10",
+   "pad_ms": 80,
+   "syllables": 64,
+   "duration_ms": 19603
+  },
+  {
+   "name": "holdout_11",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 19303
+  },
+  {
+   "name": "holdout_12",
+   "pad_ms": 200,
+   "syllables": 64,
+   "duration_ms": 18085
+  },
+  {
+   "name": "holdout_13",
+   "pad_ms": 200,
+   "syllables": 64,
+   "duration_ms": 18384
+  },
+  {
+   "name": "holdout_14",
+   "pad_ms": 1200,
+   "syllables": 64,
+   "duration_ms": 19989
+  },
+  {
+   "name": "holdout_15",
+   "pad_ms": 500,
+   "syllables": 64,
+   "duration_ms": 19077
+  },
+  {
+   "name": "holdout_16",
+   "pad_ms": 3000,
+   "syllables": 64,
+   "duration_ms": 21360
+  }
+ ],
+ "longest_file_samples": 341760
+}

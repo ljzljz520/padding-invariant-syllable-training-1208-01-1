@@ -1,0 +1,28 @@
+{
+ "name": "example_37",
+ "audio": "example_37.wav",
+ "sample_rate": 16000,
+ "pad_ms": 4000,
+ "annotations": [
+  {
+   "label": "ga",
+   "start_ms": 138.69,
+   "end_ms": 528.62
+  },
+  {
+   "label": "ko",
+   "start_ms": 582.75,
+   "end_ms": 717.88
+  },
+  {
+   "label": "ku",
+   "start_ms": 836.0,
+   "end_ms": 1116.75
+  },
+  {
+   "label": "ka",
+   "start_ms": 1215.56,
+   "end_ms": 1370.44
+  }
+ ]
+}
